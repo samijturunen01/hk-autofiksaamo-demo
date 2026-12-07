@@ -9,10 +9,10 @@
  */
 var SITE = {
   /** Frontend form this backend serves (src/forms.ts). */
-  formId: 'contact',
-  name: 'Asiakkaan verkkosivut',
-  senderName: 'Verkkosivujen yhteydenottolomake',
-  subjectPrefix: 'Uusi yhteydenotto verkkosivuilta',
+  formId: 'inquiry',
+  name: 'HK Autofiksaamo',
+  senderName: 'HK Autofiksaamon hintakysely',
+  subjectPrefix: 'Uusi hintakysely verkkosivuilta',
   /** Turnstile action. Must match site.config.ts → forms.captchaAction. */
   captchaAction: 'contact',
   /**
@@ -23,16 +23,19 @@ var SITE = {
    */
   allowedHostnames: ['localhost'],
   /** Accent colour of the long-text blocks in the notification email. */
-  accentColor: '#888888',
+  accentColor: '#4084DB',
   /**
    * Form fields in email order – the same keys and limits as the frontend form.
    * type: 'email' | 'phone' | 'long' (multi-line) | omitted (one line)
    * options: { value: 'Label', ... } limits the value to a fixed list.
    */
   fields: [
+    { key: 'ajoneuvo', label: 'Ajoneuvo', required: true, options: { henkiloauto: 'Henkilöauto', pakettiauto: 'Pakettiauto', 'kuorma-auto': 'Kuorma- tai linja-auto', vene: 'Vene', moottoripyora: 'Moottoripyörä', muu: 'Muu ajoneuvo' } },
+    { key: 'palvelu', label: 'Palvelu', required: true, options: { pesu: 'Pesu (ulko / sisä)', kiillotus: 'Kiillotus ja vahaus', pinnoitus: 'Pinnoitus', 'en-tieda': 'En osaa sanoa' } },
+    { key: 'malli', label: 'Merkki ja malli', max: 100 },
+    { key: 'message', label: 'Lisätiedot', max: 2000, type: 'long' },
     { key: 'name', label: 'Nimi', required: true, min: 2, max: 80 },
-    { key: 'email', label: 'Sähköposti', required: true, max: 120, type: 'email' },
-    { key: 'phone', label: 'Puhelinnumero', max: 30, type: 'phone' },
-    { key: 'message', label: 'Viesti', required: true, min: 10, max: 2000, type: 'long' },
+    { key: 'phone', label: 'Puhelinnumero', required: true, max: 30, type: 'phone' },
+    { key: 'email', label: 'Sähköposti', max: 120, type: 'email' },
   ],
 }

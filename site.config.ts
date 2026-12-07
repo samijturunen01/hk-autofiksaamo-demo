@@ -118,27 +118,27 @@ export const site = {
     productionUrl: '',
   },
   business: {
-    legalName: '',
-    businessId: '',
-    phone: '',
-    email: '',
-    address: { street: '', postalCode: '', city: '', country: 'FI' },
-    areaServed: [],
-    sameAs: [],
-    schemaType: 'LocalBusiness',
+    legalName: 'HK Autofiksaamo',
+    businessId: '1567844-7',
+    phone: '050 566 1436',
+    email: 'hk.autofiksaamo@saunalahti.fi',
+    address: { street: 'Salpakatu 12 B', postalCode: '80100', city: 'Joensuu', country: 'FI' },
+    areaServed: ['Joensuu', 'Pohjois-Karjala'],
+    sameAs: ['https://www.facebook.com/profile.php?id=100057230067134'],
+    schemaType: 'AutoWash',
   },
   seo: {
     titleTemplate: '%s | HK Autofiksaamo',
-    ogImage: '',
-    ogImageAlt: '',
+    ogImage: 'og.jpg',
+    ogImageAlt: 'HK Autofiksaamo – pesut, kiillotukset ja vahaukset Joensuun Salpakadulla',
   },
   forms: {
     captchaAction: 'contact',
   },
   privacy: {
-    updated: '2026-12-03',
+    updated: '2026-12-07',
     retention: {},
-    embeds: [],
+    embeds: ['google-maps'],
   },
   integrations: {
     analytics: { selected: false, provider: 'ga4' },
@@ -146,6 +146,6 @@ export const site = {
     payments: { selected: false, provider: '' },
   },
   performance: {
-    preloadFonts: [],
+    preloadFonts: ['archivo-latin-wdth-italic', 'archivo-latin-wdth-normal'],
   },
 } satisfies SiteConfig as SiteConfig

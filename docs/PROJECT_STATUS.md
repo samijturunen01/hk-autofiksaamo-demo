@@ -103,7 +103,18 @@ Etusivu `/` · Palvelut `/palvelut` · Pesut `/palvelut/pesut` · Kiillotus ja v
 
 ## Current phase
 
-Built, tested and deployed (see Testing / Deployment). Remaining: customer confirmations (below).
+Built, tested and deployed. Remaining: customer confirmations (below).
+
+## Deployment
+
+- Repository: https://github.com/samijturunen01/hk-autofiksaamo-demo (public), Pages source = GitHub Actions,
+  `DEPLOY_ENABLED=true`.
+- Live: https://samijturunen01.github.io/hk-autofiksaamo-demo/ – deployed 2026-12-07 and verified: every route
+  200, unknown URL 404, `noindex, nofollow`, footer "Konseptidemo", theme colour, logo/favicon/og served;
+  `LIVE_URL=https://samijturunen01.github.io npx playwright test tests/site` → 43 passed, 1 skipped.
+- Lesson: component classes (`.btn` etc.) must live in `@layer components`; unlayered CSS beats Tailwind
+  utilities, which hid the phone logo behind an unhidden desktop button. CI (Linux, overlay scrollbars)
+  caught it; Windows' classic scrollbar masked it locally.
 
 ## Known issues / to confirm with the customer
 

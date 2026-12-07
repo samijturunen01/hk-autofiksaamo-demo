@@ -29,8 +29,8 @@ export function Header() {
   return (
     <header ref={header} className="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
       <div className="wrap flex h-[4.5rem] items-center justify-between gap-4">
-        <HomeLink className="-my-1 flex items-center py-2">
-          <Logo className="h-9 w-auto sm:h-10" />
+        <HomeLink className="-my-1 flex min-w-0 shrink items-center py-2">
+          <Logo className="h-auto w-[7.4rem] min-[360px]:w-[8.6rem] min-[400px]:w-[9.6rem] sm:w-[11rem]" />
         </HomeLink>
 
         <nav aria-label="Päävalikko" data-nav="main" className="hidden lg:block">
@@ -43,7 +43,7 @@ export function Header() {
           </ul>
         </nav>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1.5 sm:gap-2">
           <CallButton location="header" className="btn btn-blue btn-sm hidden lg:inline-flex" label={site.business.phone} />
           <PhoneLink
             phone={site.business.phone}
@@ -53,9 +53,9 @@ export function Header() {
           >
             <Phone aria-hidden="true" className="size-5" strokeWidth={2.4} />
           </PhoneLink>
-          <button {...menu.buttonProps} className="inline-flex min-h-11 items-center gap-2 rounded-md px-3 font-bold hover:bg-sign lg:hidden">
+          <button {...menu.buttonProps} className="inline-flex min-h-11 items-center gap-1.5 rounded-md px-2.5 font-bold hover:bg-sign sm:gap-2 sm:px-3 lg:hidden">
             {menu.open ? <X aria-hidden="true" className="size-5" /> : <Menu aria-hidden="true" className="size-5" />}
-            {menu.open ? 'Sulje' : 'Valikko'}
+            <span className="max-[359px]:sr-only">{menu.open ? 'Sulje' : 'Valikko'}</span>
           </button>
         </div>
       </div>

@@ -41,7 +41,7 @@ export function WorkGallery({ limit }: { limit?: number }) {
               }}
               className={`min-h-11 rounded-md border-2 px-4 py-2 font-bold transition-colors ${filter === c.id ? 'border-blue bg-blue text-white' : 'border-line bg-white text-ink hover:border-shadow'}`}
             >
-              {c.label} <span className={filter === c.id ? 'text-white/75' : 'text-steel'}>({c.n})</span>
+              {c.label} <span className={filter === c.id ? 'text-white' : 'text-steel'}>({c.n})</span>
             </button>
           ))}
         </div>

@@ -64,7 +64,7 @@ export function Hero() {
           {strip.map((s, i) => (
             <li key={s.image} className={s.phone ? '' : 'hidden md:block'} style={{ '--i': i } as CSSProperties}>
               <figure>
-                <div className="frame frame-shadow extrude h-[clamp(7.5rem,17svh,10rem)] sm:h-[clamp(9rem,22svh,15rem)] lg:h-[clamp(9rem,25svh,17rem)]">
+                <div className="frame frame-shadow extrude-sm sm:extrude h-[clamp(7.5rem,17svh,10rem)] sm:h-[clamp(9rem,22svh,15rem)] lg:h-[clamp(9rem,25svh,17rem)]">
                   <ResponsiveImage
                     name={s.image}
                     alt={s.alt}

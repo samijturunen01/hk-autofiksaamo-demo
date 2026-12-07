@@ -29,7 +29,7 @@ export const routes = defineRoutes(
       path: '/',
       title: 'Autojen pesut, kiillotukset ja vahaukset Joensuussa',
       description:
-        'HK Autofiksaamo, Salpakatu 12 B, Joensuu: henkilö-, paketti- ja kuorma-autojen ulko- ja sisäpesut, kiillotukset ja vahaukset sekä veneiden ja moottoripyörien pesut. Soita 050 566 1436.',
+        'HK Autofiksaamo, Salpakatu 12 B, Joensuu: autojen, veneiden ja moottoripyörien pesut, kiillotukset ja vahaukset – myös kuorma- ja linja-autot. 050 566 1436.',
       nav: { label: 'Etusivu', order: 0 },
     },
     {

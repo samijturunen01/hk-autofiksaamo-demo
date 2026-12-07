@@ -30,8 +30,8 @@ var SITE = {
    * options: { value: 'Label', ... } limits the value to a fixed list.
    */
   fields: [
-    { key: 'ajoneuvo', label: 'Ajoneuvo', required: true, options: { henkiloauto: 'Henkilöauto', pakettiauto: 'Pakettiauto', 'kuorma-auto': 'Kuorma- tai linja-auto', vene: 'Vene', moottoripyora: 'Moottoripyörä', muu: 'Muu ajoneuvo' } },
-    { key: 'palvelu', label: 'Palvelu', required: true, options: { pesu: 'Pesu (ulko / sisä)', kiillotus: 'Kiillotus ja vahaus', pinnoitus: 'Pinnoitus', 'en-tieda': 'En osaa sanoa' } },
+    { key: 'ajoneuvo', label: 'Ajoneuvo', required: true, max: 200, options: { henkiloauto: 'Henkilöauto', pakettiauto: 'Pakettiauto', 'kuorma-auto': 'Kuorma- tai linja-auto', vene: 'Vene', moottoripyora: 'Moottoripyörä', muu: 'Muu ajoneuvo' } },
+    { key: 'palvelu', label: 'Palvelu', required: true, max: 200, options: { pesu: 'Pesu (ulko / sisä)', kiillotus: 'Kiillotus ja vahaus', pinnoitus: 'Pinnoitus', 'en-tieda': 'En osaa sanoa' } },
     { key: 'malli', label: 'Merkki ja malli', max: 100 },
     { key: 'message', label: 'Lisätiedot', max: 2000, type: 'long' },
     { key: 'name', label: 'Nimi', required: true, min: 2, max: 80 },

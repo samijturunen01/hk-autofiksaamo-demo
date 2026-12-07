@@ -29,7 +29,7 @@ export function Vehicles() {
         <section key={v.id} id={v.id} aria-labelledby={`${v.id}-otsikko`} className={`scroll-mt-[var(--header-offset)] py-16 sm:py-24 ${i % 2 ? 'bg-white' : 'bg-paper'}`}>
           <div className="wrap grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16">
             <div>
-              <p className="display text-[1.1rem] text-logo">0{i + 1}</p>
+              <p className="display text-[1.1rem] text-blue">0{i + 1}</p>
               <h2 id={`${v.id}-otsikko`} className="mt-2 text-[clamp(2rem,4vw,3.2rem)] text-ink">
                 {v.title}
               </h2>

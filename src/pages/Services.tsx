@@ -21,7 +21,7 @@ export function Services() {
                 <ResponsiveImage name={s.image} alt={s.imageAlt} sizes="(min-width: 1312px) 600px, (min-width: 1024px) 46vw, calc(100vw - 2.5rem)" fill imgClassName="h-full w-full object-cover" />
               </div>
               <div>
-                <p className="display text-[1.1rem] text-logo">0{i + 1}</p>
+                <p className="display text-[1.1rem] text-blue">0{i + 1}</p>
                 <h2 className="mt-2 text-[clamp(1.9rem,3.6vw,2.9rem)] text-ink">{s.name}</h2>
                 <p className="mt-4 text-[1.12rem] text-steel">{s.summary}</p>
                 <ul className="tick-list mt-5 grid gap-x-6 gap-y-1.5 sm:grid-cols-2">

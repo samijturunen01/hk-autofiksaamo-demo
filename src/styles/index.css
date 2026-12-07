@@ -170,6 +170,14 @@
   overflow: hidden;
 }
 
+@utility extrude {
+  box-shadow: 0.55rem 0.5rem 0 var(--color-shadow);
+}
+@utility extrude-sm {
+  box-shadow: 0.3rem 0.28rem 0 var(--color-shadow);
+}
+
+@layer components {
 /* ---------- Layout ---------- */
 .wrap {
   width: 100%;
@@ -205,12 +213,6 @@
 }
 
 /* The brand motif: the HK extrusion – a hard grey-blue shadow offset down-right */
-@utility extrude {
-  box-shadow: 0.55rem 0.5rem 0 var(--color-shadow);
-}
-@utility extrude-sm {
-  box-shadow: 0.3rem 0.28rem 0 var(--color-shadow);
-}
 
 /* Section rule: logo-blue bar with its shadow, drawn from the left on reveal */
 .gloss-rule {
@@ -372,6 +374,8 @@
   overflow: hidden;
   border-radius: 0.35rem;
   background: var(--color-sign);
+}
+
 }
 
 /* ---------- Scroll reveals (no vertical motion – Prompt §9) ----------

@@ -29,8 +29,8 @@ export function Header() {
   return (
     <header ref={header} className="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
       <div className="wrap flex h-[4.5rem] items-center justify-between gap-4">
-        <HomeLink className="-my-1 flex min-w-0 shrink items-center py-2">
-          <Logo className="h-auto w-[7.4rem] min-[360px]:w-[8.6rem] min-[400px]:w-[9.6rem] sm:w-[11rem]" />
+        <HomeLink className="-my-1 flex min-w-0 flex-1 items-center py-2 lg:flex-none">
+          <Logo className="h-auto w-full max-w-[8.6rem] min-[400px]:max-w-[9.6rem] sm:max-w-[11rem] lg:w-[11rem]" />
         </HomeLink>
 
         <nav aria-label="Päävalikko" data-nav="main" className="hidden lg:block">

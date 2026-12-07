@@ -120,9 +120,19 @@ Built, tested and deployed (see Testing / Deployment). Remaining: customer confi
 All photos are the company's own Facebook photos (authorised by the user, Prompt §8). Licence plates and
 boat registration numbers blurred. Details: `docs/ASSET_PROVENANCE.md`.
 
-## Testing status
+## Testing status (2026-12-07)
 
-See the end of this file (updated after `npm run validate`).
+- `npm run validate`: lint ✓, typecheck ✓, unit tests 142/142 ✓, build ✓ (9 routes + 404), check-dist 0 errors
+  0 warnings ✓, check-secrets ✓, Playwright 150 passed / 6 skipped (mouse-only and desktop-only tests on the
+  mobile project) ✓. `npm run verify:deploy` ✓.
+- Site tests (`tests/site/hk-autofiksaamo.spec.ts`): first-screen CTAs and verified facts; hero frames inside
+  the hero at 7 sizes; hero photos visible without scrolling at 4 sizes; signature moment ends and does not
+  replay; selector equal height + hover preview; reveals without vertical offset; reviews with source;
+  gallery filter + viewer; form first on the contact page; service preselect; demo form sends nothing; no
+  mention of bCare Autofiksaamo.
+- Word-break check (320/360/390/768/1024/1366, all pages): no split words, no horizontal overflow.
+- `npm run review:shots`: all pages at 1440 and 390 inspected; brand check and intro frames inspected.
+- Customer report PDF (5 pages, A4 landscape): automatic checks passed, every page inspected at 144 dpi.
 
 ## Next recommended action
 
